@@ -1,0 +1,6 @@
+{
+  "name": "AURA Memory Companion",
+  "description": "An AI-powered assist and memory companion for patients with memory loss.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
